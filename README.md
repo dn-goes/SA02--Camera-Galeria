@@ -118,7 +118,7 @@ flutter run
 
 # *👨‍💻 Autor*
 
-*Daniel Góes*
+## *Daniel Góes*
 
 ## 📘 LinkedIn - https://www.linkedin.com/in/daniel-goes-a856a4361/ 
 
